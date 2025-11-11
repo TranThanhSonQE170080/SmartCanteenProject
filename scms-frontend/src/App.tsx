@@ -1,8 +1,10 @@
 // src/App.tsx
 import './App.css';
 import { useState } from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { useAuth } from '@/contexts/AuthContext';
 import LoginForm from '@/components/Auth/LoginForm';
+import RegisterForm from '@/components/Auth/RegisterForm';
 import { Toaster } from '@/components/ui/toaster'; 
 import Sidebar from '@/components/Layout/Sidebar';
 import Header from '@/components/Layout/Header';
@@ -70,6 +72,7 @@ function App() {
     }
   };
 
+  // Màn hình loading
   if (isLoading) {
     return (
       <div className="flex h-screen w-screen items-center justify-center bg-gray-50">
@@ -81,17 +84,22 @@ function App() {
     );
   }
 
+  // Nếu chưa đăng nhập → hiển thị router cho Login & Register
   if (!user) {
     return (
-      <>
-        <LoginForm />
+      <Router>
+        <Routes>
+          <Route path="/" element={<LoginForm />} />
+          <Route path="/register" element={<RegisterForm />} />
+        </Routes>
         <Toaster />
-      </>
+      </Router>
     );
   }
 
+  // Nếu đã đăng nhập → hiển thị giao diện chính
   return (
-    <>
+    <Router>
       <div className="fixed inset-0 flex bg-gray-50 overflow-hidden">
         <Sidebar 
           activeTab={activeTab} 
@@ -113,7 +121,7 @@ function App() {
         </div>
       </div>
       <Toaster />
-    </>
+    </Router>
   );
 }
 
