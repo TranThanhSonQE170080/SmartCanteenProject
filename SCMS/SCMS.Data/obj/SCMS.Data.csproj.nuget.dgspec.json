@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\SWD\\Smart Canteen Management System\\SCMS\\SCMS.Data\\SCMS.Data.csproj": {}
+    "C:\\Users\\DELL\\Downloads\\SmartCanteenProject\\SCMS\\SCMS.Data\\SCMS.Data.csproj": {}
   },
   "projects": {
-    "C:\\SWD\\Smart Canteen Management System\\SCMS\\SCMS.Data\\SCMS.Data.csproj": {
+    "C:\\Users\\DELL\\Downloads\\SmartCanteenProject\\SCMS\\SCMS.Data\\SCMS.Data.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\SWD\\Smart Canteen Management System\\SCMS\\SCMS.Data\\SCMS.Data.csproj",
+        "projectUniqueName": "C:\\Users\\DELL\\Downloads\\SmartCanteenProject\\SCMS\\SCMS.Data\\SCMS.Data.csproj",
         "projectName": "SCMS.Data",
-        "projectPath": "C:\\SWD\\Smart Canteen Management System\\SCMS\\SCMS.Data\\SCMS.Data.csproj",
-        "packagesPath": "C:\\Users\\LAPTOP ASUS\\.nuget\\packages\\",
-        "outputPath": "C:\\SWD\\Smart Canteen Management System\\SCMS\\SCMS.Data\\obj\\",
+        "projectPath": "C:\\Users\\DELL\\Downloads\\SmartCanteenProject\\SCMS\\SCMS.Data\\SCMS.Data.csproj",
+        "packagesPath": "C:\\Users\\DELL\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\DELL\\Downloads\\SmartCanteenProject\\SCMS\\SCMS.Data\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "D:\\vs2022 Shared\\NuGetPackages"
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\LAPTOP ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\DELL\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,6 +26,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -65,7 +66,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
